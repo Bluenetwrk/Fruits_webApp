@@ -89,6 +89,7 @@ import InterviewScreen from "./Job-Portal/QRCode/InterviewScreen";
 // import Test from "./Job-Portal/Jobs/Test";
 import MyAppliedDrives from "./Job-Portal/Jobs/MyAppliedDrives";
 import HomeWalkin from "./Job-Portal/Jobs/AllHomeWalkins";
+import HotelBooking from "./Job-Portal/HotelBooking/HotelBooking";
 // import PostFraud from "./Job-Portal/Jobs/PostFraud";
 axios.defaults.baseURL = " https://itwalkin-backend-testrelease-2-0-1-0824-ns0g.onrender.com" // Render Test
 
@@ -1036,7 +1037,9 @@ const [showMobileSearchIcon, setShowMobileSearchIcon]= useState(true)
           <Routes>
           <Route path="/scan/drive/:driveId" element={<ScanDrive  />} />
             <Route path='/fraud-form' element={<PostFraudForm/>}></Route>
+            <Route path='/hotelbooking' element={<HotelBooking/> }></Route>
             <Route path="/" element={
+             
               <Home 
               selectedlocationOption={selectedlocationOption}
               showMobileSearchIcon={showMobileSearchIcon} setShowMobileSearchIcon={setShowMobileSearchIcon}
