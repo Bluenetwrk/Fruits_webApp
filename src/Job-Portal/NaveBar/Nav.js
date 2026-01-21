@@ -319,7 +319,10 @@ function Nav(props) {
                   class=" fa fa-search" onClick={() => {ChangeSideNaveBar();props.setSearchClick((currentValue)=>!currentValue)}} ></i>
                  </div>
                 <div className={Styles.ITwalkinWrapper}>
-                   <img className={Styles.IwalkinLogologo} src={Itwalkinlogo} />
+                   {/* <img className={Styles.IwalkinLogologo} src={Itwalkinlogo} /> */}
+                   <div style={{display:"flex", alignItems:"center"}}>
+                  <h2 style={{color:"white", textAlign:"center", marginTop:"15px", marginLeft:"6px"}}>fruits-webapp</h2>
+                  </div>
                 </div>
                   <div><NavLink to="/alljobs" className={Styles.AllJobJobSeeker}  style={navLinkStyles}>All Jobs </NavLink>
                   </div>
@@ -417,7 +420,7 @@ function Nav(props) {
                        <div  style={{
                          width: '350px',
                          padding: '20px',
-                         backgroundColor: 'rgb(40,4,99)',
+                         backgroundColor: 'rgb(41, 65, 115)',
                          color: 'white',
                          fontSize: '12px',
                          borderRadius: '5px',
@@ -517,9 +520,12 @@ function Nav(props) {
                     </div>
                    </div>
                    <div className={Styles.ITwalkinWrapper}>
-                      <img className={Styles.IwalkinLogologo} src={Itwalkinlogo} />
+                      {/* <img className={Styles.IwalkinLogologo} src={Itwalkinlogo} /> */}
+                      <div style={{display:"flex", alignItems:"center"}}>
+                  <h2 style={{color:"white", textAlign:"center", marginTop:"15px", marginLeft:"6px"}}>fruits-webapp</h2>
+                  </div>
                    </div>
-                   <div>
+                   <div style={{marginLeft:"12%"}}>
                       <NavLink to="/PostJobs" className={Styles.PostJobLink} style={navLinkStyles}>Post a Item</NavLink>
                    </div>
                    {screenSize.width > 850 && 
@@ -765,11 +771,14 @@ function Nav(props) {
                       </div>
                       <div>
                           <div className={Styles.ITwalkinWrapper}>
-                           <img className={Styles.IwalkinLogologo} src={Itwalkinlogo} />
+                           {/* <img className={Styles.IwalkinLogologo} src={Itwalkinlogo} /> */}
+                           <div style={{display:"flex", alignItems:"center"}}>
+                  <h2 style={{color:"white", textAlign:"center", marginTop:"15px", marginLeft:"6px"}}>fruits-webapp</h2>
+                  </div>
                           </div> 
                       </div>
                       <div>
-                      <NavLink to="/" className={Styles.HomeJobs} style={navLinkStyles}><i style={{ marginLeft: 0, marginRight: "5px" }} class="fa-solid fa-house"></i>Home</NavLink>   
+                      <NavLink to="/" className={Styles.HomeJobs} style={navLinkStyles}><i style={{ marginLeft: 0, marginRight: "5px",}} class="fa-solid fa-house"></i>Home</NavLink>   
                       </div>
                       <div ref={alertRef} style={{position:"relative"}}>
                         {/* <div onClick={()=>setresumeAlert((prev)=>prev=!prev)} className={Styles.AllJobJobSeeker} style={{cursor:"pointer"}}>
@@ -780,7 +789,7 @@ function Nav(props) {
         style={{
           width: '300px',
           padding: '20px',
-          backgroundColor: 'rgb(40,4,99)',
+          backgroundColor: 'rgb(41, 65, 115)',
           color: 'white',
           fontSize: '12px',
           borderRadius: '5px',
@@ -801,7 +810,7 @@ function Nav(props) {
               onClick={() => {navigate("/Job-Seeker-Login"); setresumeAlert(false)}}
               style={{
                 padding: '8px 16px',
-                backgroundColor: '#4CAF50',
+                backgroundColor: 'rgb(41, 65, 115)',
                 color: 'white',
                 border: 'none',
                 borderRadius: '5px',
@@ -815,7 +824,7 @@ function Nav(props) {
               onClick={()=> setresumeAlert(false)}
               style={{
                 padding: '8px 16px',
-                backgroundColor: '#4CAF50',
+                backgroundColor: 'rgb(41, 65, 115)',
                 color: 'white',
                 border: 'none',
                 borderRadius: '5px',
@@ -932,7 +941,7 @@ function Nav(props) {
                             <div  style={{
                               width: '350px',
                               padding: '20px',
-                              backgroundColor: 'rgb(40,4,99)',
+                              backgroundColor: 'rgb(41, 65, 115)',
                               color: 'white',
                               fontSize: '12px',
                               borderRadius: '5px',
@@ -953,7 +962,7 @@ function Nav(props) {
               onClick={() => {navigate("/JobSeekerLogin");setbgvAlert(false)}}
               style={{
                 padding: '8px 16px',
-                backgroundColor: '#4CAF50',
+                backgroundColor: 'rgb(41, 65, 115)',
                 color: 'white',
                 border: 'none',
                 borderRadius: '5px',
@@ -967,7 +976,7 @@ function Nav(props) {
              onClick={() => {navigate("/EmployeeLogin");setbgvAlert(false)}}
               style={{
                 padding: '8px 16px',
-                backgroundColor: '#4CAF50',
+                backgroundColor: 'rgb(41, 65, 115)',
                 color: 'white',
                 border: 'none',
                 borderRadius: '5px',
@@ -1099,7 +1108,7 @@ function Nav(props) {
         style={{
           width: '300px',
           padding: '20px',
-          backgroundColor: 'rgb(40,4,99)',
+          backgroundColor: 'rgb(41, 65, 115)',
           color: 'white',
           fontSize: '12px',
           borderRadius: '5px',
@@ -1120,7 +1129,7 @@ function Nav(props) {
               onClick={() => {navigate("/JobSeekerLogin"); setfraudAlert(false)}}
               style={{
                 padding: '8px 16px',
-                backgroundColor: '#4CAF50',
+                backgroundColor: 'rgb(41, 65, 115)',
                 color: 'white',
                 border: 'none',
                 borderRadius: '5px',
@@ -1132,9 +1141,9 @@ function Nav(props) {
             </button>
             <button
              onClick={() => {navigate("/EmployeeLogin"); setfraudAlert(false)}}
-              style={{
-                padding: '8px 16px',
-                backgroundColor: '#4CAF50',
+             style={{
+              padding: '8px 16px',
+              backgroundColor: 'rgb(41, 65, 115)',
                 color: 'white',
                 border: 'none',
                 borderRadius: '5px',
@@ -1192,7 +1201,11 @@ function Nav(props) {
                   
                 <div className={Styles.ITwalkinWrapper} style={{marginTop:"13px", width:"96px", position:"relative"}}> 
  
-                  <img className={Styles.MobIwalkinLogologo} src={Itwalkinlogo}  />
+                  {/* <img className={Styles.MobIwalkinLogologo} src={Itwalkinlogo}  /> */}
+
+                  <div>
+                        <div style={{color:"white",marginLeft:"10px",fontWeight:"600", fontSize:"16px"}}>fruits-webapp</div>
+                      </div>
                   {showprofile ?
                   <div className={Styles.Alldownwrapper} >
                   <div className={Styles.MobJobseekerDropdownwrapperlogin} ref={menuRef} >
@@ -1214,7 +1227,7 @@ function Nav(props) {
                 {/* <div className={Styles.resumeMenuVisible}><NavLink to="/resumes" className={Styles.AllJobJobSeeker}  ><sup style={{border:"2px solid white",borderRadius:"25px",padding:"2px"}}>Beta</sup> <br></br>Resume<br></br> Builder </NavLink></div> */}
 
                  <div style={{display:"flex", flexDirection:"column"}}>
-                  <div className={Styles.allJobMobspl}> <NavLink to="/alljobs" className={`${Styles.Moblink} ${Styles.AlllJobs}`} >All Jobs </NavLink> </div>
+                  <div className={Styles.allJobMobspl}> <NavLink to="/alljobs" className={`${Styles.Moblink} ${Styles.AlllJobs}`} >All Items </NavLink> </div>
                   {/* <div className={Styles.resumeMenuVisibleMob}><NavLink to="/resumes" className={Styles.AllJobJobSeeker}  > Resume Builder
                   <sup style={{border:"2px solid white",borderRadius:"25px",padding:"2px"}}>Beta</sup> </NavLink></div> */}
                   </div>
@@ -1323,9 +1336,12 @@ className={props.ShowSideNave ? "fas fa-times" : "fas fa-bars"} ref={SimgRef} on
                         
                   </div>
                   
-                   <div>
+                   {/* <div>
                      <img style={{width:"80%"}}  className={Styles.MobIwalkinLogologo} src={Itwalkinlogo} />
-                    </div>
+                    </div> */}
+                    <div>
+                        <div style={{color:"white",marginLeft:"10px",fontWeight:"600", fontSize:"16px"}}>fruits-webapp</div>
+                      </div>
                     <div>
                     <NavLink to="/PostJobs" style={{marginLeft:"-24%"}}className={`${Styles.Moblink} ${Styles.PostJob}`} >Post an Item</NavLink>
                     </div>
@@ -1379,7 +1395,10 @@ className={props.ShowSideNave ? "fas fa-times" : "fas fa-bars"} ref={SimgRef} on
                     <div className={Styles.ITwalkinWrapper}>
                       {/* <p className={Styles.ITwalkin}>ITwalkin</p>
                       <p className={Styles.onlyforITjobs}>Only for IT jobs</p> */}
-                        <img className={Styles.MobIwalkinLogologo} src={Itwalkinlogo} />
+                        {/* <img className={Styles.MobIwalkinLogologo} src={Itwalkinlogo} /> */}
+                        <div>
+                        <div style={{color:"white",marginLeft:"10px",fontWeight:"600", fontSize:"16px"}}>fruits-webapp</div>
+                      </div>
 
                     </div>
                     {/* </div> */}
@@ -1420,7 +1439,10 @@ className={props.ShowSideNave ? "fas fa-times" : "fas fa-bars"} ref={SimgRef} on
                         </div>
                       </div>
                       <div>
-                        <img className={Styles.MobIwalkinLogologo} src={Itwalkinlogo} />
+                        {/* <img className={Styles.MobIwalkinLogologo} src={Itwalkinlogo} /> */}
+                        <div>
+                        <div style={{color:"white",marginLeft:"10px",fontWeight:"600", fontSize:"16px"}}>fruits-webapp</div>
+                      </div>
                       </div>
 
                       <div style={{display:"flex", flexDirection:"column"}}>
@@ -1435,7 +1457,7 @@ className={props.ShowSideNave ? "fas fa-times" : "fas fa-bars"} ref={SimgRef} on
         style={{
           width: '75%',
           padding: '20px',
-          backgroundColor: 'rgb(40,4,99)',
+          backgroundColor: 'rgb(41, 65, 115)',
           color: 'white',
           fontSize: '12px',
           borderRadius: '5px',
@@ -1456,7 +1478,7 @@ className={props.ShowSideNave ? "fas fa-times" : "fas fa-bars"} ref={SimgRef} on
               onClick={() => {navigate("/Job-Seeker-Login"); setresumeAlert(false)}}
               style={{
                 padding: '8px 16px',
-                backgroundColor: '#4CAF50',
+                backgroundColor: 'rgb(41, 65, 115)',
                 color: 'white',
                 border: 'none',
                 borderRadius: '5px',
@@ -1470,7 +1492,7 @@ className={props.ShowSideNave ? "fas fa-times" : "fas fa-bars"} ref={SimgRef} on
               onClick={()=> setresumeAlert(false)}
               style={{
                 padding: '8px 16px',
-                backgroundColor: '#4CAF50',
+                backgroundColor: 'rgb(41, 65, 115)',
                 color: 'white',
                 border: 'none',
                 borderRadius: '5px',
