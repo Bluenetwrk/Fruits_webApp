@@ -324,7 +324,7 @@ function Nav(props) {
                   <h2 style={{color:"white", textAlign:"center", marginTop:"15px", marginLeft:"6px"}}>fruits-webapp</h2>
                   </div>
                 </div>
-                  <div><NavLink to="/alljobs" className={Styles.AllJobJobSeeker}  style={navLinkStyles}>All Jobs </NavLink>
+                  <div><NavLink to="/alljobs" className={Styles.AllJobJobSeeker}  style={navLinkStyles}>All Items </NavLink>
                   </div>
                   {/* <div><NavLink to="/resumes" className={Styles.AllJobJobSeeker}  style={navLinkStyles}>
                    Resume Builder <sup style={{border:"2px solid white",borderRadius:"25px",padding:"2px"}}>Beta</sup> </NavLink></div> */}
@@ -1058,8 +1058,8 @@ function Nav(props) {
                          {
                            ShowRegister?
                            <div className={Styles.dropdownwrapperHomeRegistration} ref={newReg} >
-                           //<p onClick={()=>{navigate("/New-Registration");setShowRegister(false)}}>Employer Registration</p>
-                           <p onClick={()=>{navigate("/Jobseeker-New-Registration");setShowRegister(false)}}>JobSeeker Registration</p>
+                           <p onClick={()=>{navigate("/New-Registration");setShowRegister(false)}}>Vendor Registration</p>
+                           <p onClick={()=>{navigate("/Jobseeker-New-Registration");setShowRegister(false)}}>Customer Registration</p>
                            </div>
                            :""
                          }
@@ -1108,7 +1108,7 @@ function Nav(props) {
         style={{
           width: '300px',
           padding: '20px',
-          backgroundColor: 'rgb(41, 65, 115)',
+          backgroundColor: 'rgb(40, 4, 99)',
           color: 'white',
           fontSize: '12px',
           borderRadius: '5px',
@@ -1129,7 +1129,7 @@ function Nav(props) {
               onClick={() => {navigate("/JobSeekerLogin"); setfraudAlert(false)}}
               style={{
                 padding: '8px 16px',
-                backgroundColor: 'rgb(41, 65, 115)',
+                backgroundColor: 'rgb(40, 4, 99)',
                 color: 'white',
                 border: 'none',
                 borderRadius: '5px',
@@ -1137,13 +1137,13 @@ function Nav(props) {
                 cursor: 'pointer',
               }}
             >
-              JobSeeker Login
+              Customer Login
             </button>
             <button
              onClick={() => {navigate("/EmployeeLogin"); setfraudAlert(false)}}
              style={{
               padding: '8px 16px',
-              backgroundColor: 'rgb(41, 65, 115)',
+              backgroundColor: 'rgb(40, 4, 99)',
                 color: 'white',
                 border: 'none',
                 borderRadius: '5px',

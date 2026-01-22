@@ -39,7 +39,7 @@ function SearchParams() {
     <>
     
     <div className={styles.BothsignUpWrapper}>
-      <p>Job Seeker Login</p>
+      <p>CustomerLogin</p>
 
           <input className={styles.inputs} type="mail" placeholder='enter email id'
             value={email} autoComplete="on" onChange={(e) => { setEmail(e.target.value); setseachParams({q:e.target.value}) }} />
