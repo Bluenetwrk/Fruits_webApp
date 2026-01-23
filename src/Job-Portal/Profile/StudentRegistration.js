@@ -852,7 +852,7 @@ border:"none",padding: "4px 8px"}} onClick={DeleteProfile}>Delete</button>
         <div style={{display:"flex", justifyContent:"space-between"}}>
              <button class={styles.empRegBackButton} style={{cursor:"pointer",height:"40px"}} 
              onClick={()=>{navigate(-1)}}>Back</button>
-             <h1 >New Jobseeker Registration Form</h1>
+             <h1 >New Customer Registration Form</h1>
              <div>
              <button ref={helpBtnRef} class={styles.empRegBackButton} style={{cursor:"pointer",height:"40px",marginRight:"10px"}} 
              onClick={()=>setHelpClicked((prev)=>!prev)}>Help</button>
@@ -1600,7 +1600,7 @@ border:"none",padding: "4px 8px"}} onClick={DeleteProfile}>Delete</button>
              )
             }
            </div>
-         <h1 style={{marginRight:"0px",fontSize:"21px",marginLeft:"10px"}}>New Jobseeker Registration Form</h1>
+         <h1 style={{marginRight:"0px",fontSize:"21px",marginLeft:"10px"}}>New Customer Registration Form</h1>
  
          <p style={{ fontStyle: "italic", color: "green" }}>{topMessage}</p>
              <label className={styles.MobileinputName}>
