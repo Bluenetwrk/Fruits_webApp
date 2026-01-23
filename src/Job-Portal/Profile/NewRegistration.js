@@ -625,7 +625,7 @@ const helpData = [
          <div style={{display:"flex", justifyContent:"space-between"}}>
              <button class={styles.empRegBackButton} style={{cursor:"pointer",height:"40px"}} 
              onClick={()=>{navigate(-1)}}>Back</button>
-             <h1 style={{whiteSpace:"normal"}}>New Employer/Consultant Registration Form</h1>
+             <h1 style={{whiteSpace:"normal"}}>New Vendor Registration Form</h1>
 
              <div>
              <button ref={helpBtnRef} class={styles.empRegBackButton} style={{cursor:"pointer",height:"40px",marginRight:"10px"}} 
@@ -831,7 +831,7 @@ const helpData = [
              )
             }
              </div>
-         <h1 style={{marginLeft:"5px",marginRight:"0px",whiteSpace:"normal",fontSize:"21px"}}>New Employer/ Consultant Registration Form</h1>
+         <h1 style={{marginLeft:"5px",marginRight:"0px",whiteSpace:"normal",fontSize:"21px"}}>New Vendor Registration Form</h1>
 
          <p style={{ fontStyle: "italic", color: "green" }}>{topMessage}</p>
 
