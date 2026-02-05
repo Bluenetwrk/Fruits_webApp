@@ -649,7 +649,7 @@ const helpData = [
 <>
 
             <label className={styles.inputName}>
-              <h4>Company Name: </h4>
+              <h4>Vendor Name: </h4>
               <input maxLength="40" className={styles.input} value={CompanyName} onChange={(e) => {handleCompanyname(e) }} type="text" />
             </label>
 
@@ -661,21 +661,21 @@ const helpData = [
             {/* {TypeofOrganisation? <option style={{color:"blue"}} >{TypeofOrganisation}</option>
             :<option value="" >Select Company type</option>
             } */}
-              <option value="Pvt.Ltd.">Pvt. Ltd.</option>
-              <option value="Firm">Firm</option>
-              <option value="Consultancy">Consultancy</option> 
-              <option value="Individual">Individual</option> 
+              <option value="Pvt.Ltd.">Wholesaler</option>
+              <option value="Firm">Retailer</option>
+              <option value="Consultancy">Distributor</option> 
+              <option value="Individual">Supplier</option> 
             </select>                                 
             </div>  
 
             <label className={styles.inputName}>
-              <h4>Company Email id:**</h4>
+              <h4>Vendor Email id:**</h4>
               <input className={styles.input} value={CompanyEmail} onChange={(e) => { handleCompanyEmail(e) }} type="text" /><br></br>
               <span style={{color:"red", marginLeft:"5%"}}>{compemailError}</span>
             </label>
 
             <label className={styles.inputName}>
-              <h4>Company Contact No:</h4>
+              <h4>Vendor Contact No:</h4>
               <input maxLength="13"  className={styles.input} value={CompanyContact} onChange={(e) => { handleCompanyPhoneNumber(e) }} type="text" 
                onFocus={(e) => {
                 if (!e.target.value.startsWith('+91')) {
@@ -705,24 +705,24 @@ const helpData = [
             </label> */}
 
             <label className={styles.inputName}>
-              <h4>Company Address:</h4>
+              <h4>Vendor Address:</h4>
               <input  ref={inputRef} maxLength="200" className={styles.input} value={CompanyAddress} onChange={(e) => { handleCompanyAddress(e) }} type="text" />
             </label>
 
             <label className={styles.inputName}>
-              <h4>Primary User Name : <span style={{fontWeight:800, fontSize:"medium"}} title='(primary user will have the admin right for your
+              <h4>Vendor Contact Person : <span style={{fontWeight:800, fontSize:"medium"}} title='(primary user will have the admin right for your
                 company, primary user can add or remove multiple secondary user)'><i class="fa-solid fa-circle-info"></i></span></h4>
               <input maxLength="40" className={styles.input}  value={name}  onChange={(e) => { setname(e.target.value) }} type="text" />
             </label>
 
             <label className={styles.inputName}>
-              <h4>Primary User Email Id:**</h4>
+              <h4>Vendor Contact Email:**</h4>
               <input className={styles.input} value={email}  onChange={(e) => { handlesetemail(e) }} type="text" />
              <br></br> <span style={{color:"red", marginLeft:"5%"}}>{emailError}</span>           
             </label>
             
             <label className={styles.inputName}>
-              <h4>Primary user Designation:</h4>
+              <h4>Vendor Role</h4>
               <input maxLength="90" className={styles.input} value={PrimeryuserDesignation} onChange={(e) => {handlePrimeryuserDesignation(e) }} type="text" />
             </label>
 
@@ -773,7 +773,7 @@ const helpData = [
 
 
 <div className={styles.EmpEditor}>
-            <h4>About Company:</h4>
+            <h4>About Vendor:</h4>
             <div className={`screen1 ${styles.screen1}`} style={{ marginTop: "-10px", marginLeft: "11px", width: "103%" }}>
     {/* <JoditEditor ref={editor} value={AboutCompany.toString()} onChange={(e) => setAboutCompany(e)} /> */}
     <CustomTextEditor ref={editor} className={Style.inputbox} value={AboutCompany} onChange={setAboutCompany}/>
