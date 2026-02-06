@@ -144,6 +144,7 @@ function StudentUpdateProfile(props) {
      const [phoneNumber, setphoneNumber] = useState("")
      const [Aadhar, setAadhar] = useState("")
      const [panCard, setpanCard] = useState("")
+     const [GSTIN, setGSTIN] = useState("")
      const [NoticePeriod, setNoticePeriod] = useState("")
      const [ExpectedSalary, setExpectedSalary] = useState("")
      const [currentCTC, setcurrentCTC] = useState("")
@@ -412,6 +413,12 @@ if(confirm){
     const value = event.target.value;
     const sanitizedValue = value.replace(/[^\w\s]/gi, ''); // Regex to remove special characters
     setpanCard(sanitizedValue);
+  };
+
+  const GSTINhandleChange = (event) => {
+    const value = event.target.value;
+    const sanitizedValue = value.replace(/[^\w\s]/gi, ''); // Regex to remove special characters
+    setGSTIN(sanitizedValue);
   };
   function handleNoticePeriod(e){
     // const value = e.target.value;
@@ -803,7 +810,7 @@ const qualifications = [
   
 
   return (
-    <>
+    <div style={{backgroundColor: "rgb(240, 240, 241)", height:"100vh"}}>
 
       {/* <div className={styles.EntireFullWrapperStd} >
         <div className={styles.EntireWrapperStd}>
@@ -869,7 +876,7 @@ border:"none",padding: "4px 8px"}} onClick={DeleteProfile}>Delete</button>
          <p style={{ fontStyle: "italic", color: "green" }}>{topMessage}</p>
          <div className={styles.inputWrapper}>
               <label className={styles.inputName}>
-                <h4>Name:</h4>
+                <h4>Customer Name:</h4>
                 <input maxLength="22" className={styles.input} value={name}  onChange={(e) => { setname(e.target.value) }} type="text" />
               </label>
 
@@ -884,7 +891,7 @@ border:"none",padding: "4px 8px"}} onClick={DeleteProfile}>Delete</button>
 
               
               <label className={styles.inputName}>
-                <h4>City: 
+                <h4>Delivery City: 
                   {/* <span style={{color:"blue"}}>{city}</span> */}
                 </h4>
                 {/* <input maxLength="15" className={styles.input} value={city} onChange={(e) => { setCity(e.target.value) }} type="text" /> */}
@@ -912,7 +919,7 @@ border:"none",padding: "4px 8px"}} onClick={DeleteProfile}>Delete</button>
 
              </label>
 
-              <label className={styles.inputName}>
+              {/* <label className={styles.inputName}>
                 <h4>Current Employer:</h4>
                  <input
                    type="text"
@@ -923,18 +930,18 @@ border:"none",padding: "4px 8px"}} onClick={DeleteProfile}>Delete</button>
                    style={{ width: "80%",}}
                    placeholder="Search your Current Employer"
                  />      
-               </label>
+               </label> */}
 
-               <label className={styles.inputName} style={{position:"relative"}} >
+               {/* <label className={styles.inputName} style={{position:"relative"}} >
                 <h4>Total years of Experience: </h4>
                 <input maxLength="3" className={styles.input} value={Experiance} onChange={(e) => { handleExperiance(e) }} type="text" />
                 <span className={styles.suffix}>{Experiance===""?"":"YRS"}</span>
                 
                 
-              </label>
+              </label> */}
 
 
-              <div style={{display:"flex", flexDirection:"column", alignItems:"start", width:"100%", marginLeft: "3%"}}>        
+              {/* <div style={{display:"flex", flexDirection:"column", alignItems:"start", width:"100%", marginLeft: "3%"}}>        
 <div
       style={{
         maxWidth: "400px",
@@ -1041,9 +1048,9 @@ border:"none",padding: "4px 8px"}} onClick={DeleteProfile}>Delete</button>
     </div>
 
        
-            </div>
+            </div> */}
               <label className={styles.inputName}>
-                <h4>Age:</h4>
+                <h4>Age (Optional):</h4>
                 <input maxLength="3" className={styles.input} value={age} onChange={(e) => { handleAge(e) }} type="number" />
               </label>
 
@@ -1065,16 +1072,20 @@ border:"none",padding: "4px 8px"}} onClick={DeleteProfile}>Delete</button>
               </label>
 
               <label className={styles.inputName}>
-                <h4>Aadhaar Number: &nbsp;<span className={styles.hint}>(Optional)</span></h4>
+                <h4>Government ID: &nbsp;<span className={styles.hint}>(Optional)</span></h4>
                 <input maxLength="14" className={styles.input}   value={Aadhar.replace(/(\d{4})(?=\d)/g, "$1 ").trim()} onChange={(e) => { AadharhandleChange(e) }} type="text" />
               </label>
 
               <label className={styles.inputName}>
-                <h4>Pan Card Number: &nbsp;<span className={styles.hint}>(Optional)</span></h4>
+                <h4>Pan: &nbsp;<span className={styles.hint}>(Optional)</span></h4>
                 <input maxLength="10" className={styles.input} value={panCard} onChange={(e) => { PanCardhandleChange(e) }} type="text" />
               </label>
 
               <label className={styles.inputName}>
+                <h4>Vendor GSTIN Number: &nbsp;<span className={styles.hint}>(Optional)</span></h4>
+                <input maxLength="10" className={styles.input} value={GSTIN} onChange={(e) => { GSTINhandleChange(e) }} type="text" />
+              </label>
+              {/* <label className={styles.inputName}>
                 <h4>Notice Period in days: </h4>
                 <input maxLength="6" className={styles.input} value={NoticePeriod} onChange={(e) => { handleNoticePeriod(e) }} type="text" />
               </label>
@@ -1089,24 +1100,22 @@ border:"none",padding: "4px 8px"}} onClick={DeleteProfile}>Delete</button>
                 <h4>Current CTC:</h4>
                 <input maxLength="3" className={styles.input} value={currentCTC} onChange={(e) => {handleCurrentCTC(e)}} type="text" />
                 <span className={styles.suffix}>{currentCTC===""?"":"LPA"}</span>
-              </label>
+              </label> */}
 
               {/* <label className={styles.inputName}>
                 <h4>Qualification:</h4>
                 <input maxLength="6" className={styles.input} value={Qualification} onChange={(e) => {handleQualification(e) }} type="text" />
               </label> */}
               
-              <div ref={containerRef} style={{ position: "relative",}} className={styles.inputName}>
+              {/* <div ref={containerRef} style={{ position: "relative",}} className={styles.inputName}>
                 
                  <h4>Qualification:</h4>
-                 {/* Clickable Select Box */}
                   <div  onClick={() => setMenuOpen((prev) => !prev)} style={{cursor: "pointer", marginTop:"-10px", display:"flex", alignItems:"center"}} className={styles.input}>
                      <div style={{paddingLeft:"7px"}}>
                      {Qualification? `${Qualification}` : "Select your qualification"}
                   </div>
                  </div>
 
-                {/* Menu Dropdown */}
                  {menuOpen && (
                     <div
                       style={{
@@ -1169,21 +1178,21 @@ border:"none",padding: "4px 8px"}} onClick={DeleteProfile}>Delete</button>
                 ))}
             </div>
             )}
-          </div>
+          </div> */}
 
-           <div style={{display:"flex", gap:"14px", marginLeft:"15px"}}>
+           {/* <div style={{display:"flex", gap:"14px", marginLeft:"15px"}}>
 
-             <div style={{width:"50%"}}>  
+             <div style={{width:"50%"}}>   */}
               {/* <label className={styles.inputName}>
                 <h4>Experience: &nbsp;<span className={styles.hint}>(e.g 3Y or 10Y)</span></h4>
                 <input maxLength="3" className={styles.input} value={Experiance} onChange={(e) => { handleExperiance(e) }} type="text" />
               </label> */}
 
-              <label className={styles.inputName}>
+              {/* <label className={styles.inputName}>
                 <h4>Skill Tags: </h4>
-              <div className={Style.JobtitleFilterWrapper} style={{height:"120px",marginBottom:"15px"}}>
+              <div className={Style.JobtitleFilterWrapper} style={{height:"120px",marginBottom:"15px"}}> */}
             {/* <buton className={ Active.length===0? Style.active:Style.JobtitleFilter} onClick={() => { getjobs() }}>All</buton> */}
-            {
+            {/* {
               jobTags.map((tags, i) => {
                 return (
                                    
@@ -1191,9 +1200,9 @@ border:"none",padding: "4px 8px"}} onClick={DeleteProfile}>Delete</button>
                     tags.value==="EXPERIENCE" || tags.value==="Job Type" || tags.value==="INDUSTRY" || tags.value==="TOOLS/PROTOCOLS" || tags.value==="ROLE" || tags.value==="COMPANY TYPE" } 
                     className={tags.value==="TECHNOLOGIES" || tags.value==="EDUCATION" || tags.value==="COLLEGE TYPE" || tags.value==="NOTICE PERIOD" || tags.value==="SALARY" || 
                     tags.value==="EXPERIENCE" || tags.value==="Job Type" || tags.value==="INDUSTRY" || tags.value==="TOOLS/PROTOCOLS" || tags.value==="COMPANY TYPE" || tags.value==="ROLE"?
-                    Style.TagHeading: 
-                    //  Active === tags.value ? 
-                    Tags.findIndex(  (present)=>{
+                    Style.TagHeading:  */}
+                   
+                    {/* Tags.findIndex(  (present)=>{
                       return(
                         present===tags.value
                       )
@@ -1277,7 +1286,7 @@ border:"none",padding: "4px 8px"}} onClick={DeleteProfile}>Delete</button>
                </div>
            </div>
 
-           </div>
+           </div> */}
 
               
               {/* <label className={styles.inputName}>
@@ -1413,7 +1422,7 @@ border:"none",padding: "4px 8px"}} onClick={DeleteProfile}>Delete</button>
              </div> */}
          {/* </div>  */}
 
-<div style={{display:"flex", flexDirection:"column", alignItems:"start", width:"100%"}}>        
+{/* <div style={{display:"flex", flexDirection:"column", alignItems:"start", width:"100%"}}>         */}
 {/* <div
       style={{
         maxWidth: "400px",
@@ -1521,9 +1530,9 @@ border:"none",padding: "4px 8px"}} onClick={DeleteProfile}>Delete</button>
       ))}
     </div> */}
 
-        <div style={{display:"flex"}}>
+        <div style={{display:"flex", justifyContent:"center", width:"100%"}}>
 
-        <div className={STyles.signUpWrapper} style={{marginRight:"45px", marginBottom:"20px"}} 
+        <div className={STyles.signUpWrapper} style={{marginBottom:"20px"}} 
               onClick={(!name || !email || !age || !phoneNumber ||!Aadhar ||!panCard ||!NoticePeriod ||!ExpectedSalary ||!currentCTC ||!Qualification ||!Experiance ||
                 !tenth||!twelfth ||!degree ||!college||!Tags)
       ? NoEmailAlert : emailError? InvalidEmailAlert :login}>
@@ -1533,7 +1542,7 @@ border:"none",padding: "4px 8px"}} onClick={DeleteProfile}>Delete</button>
           </div>
           </div>
           
-          <div className={STyles.signUpWrapper} style={{marginLeft:"20px", marginBottom:"20px"}} onClick={(e) => { saveMicrosoft(e) }} >
+          <div className={STyles.signUpWrapper} style={{marginLeft:"10px", marginBottom:"20px"}} onClick={(e) => { saveMicrosoft(e) }} >
           <div className={STyles.both}>
             <img className={STyles.google} src={ MicosoftImage}/> 
             <p className={STyles.signUpwrap} >Register with Microsoft</p>
@@ -1548,7 +1557,7 @@ border:"none",padding: "4px 8px"}} onClick={DeleteProfile}>Delete</button>
 
             
 
-            </div>
+            {/* </div> */}
               {/* <div style={{display:"flex", marginLeft:"50%", marginTop:"-50px"}}> */}
 
               {/* <div className={STyles.signUpWrapper} style={{marginLeft:"50px", marginBottom:"20px"}} onClick={saveUpdate}>
@@ -1604,7 +1613,7 @@ border:"none",padding: "4px 8px"}} onClick={DeleteProfile}>Delete</button>
  
          <p style={{ fontStyle: "italic", color: "green" }}>{topMessage}</p>
              <label className={styles.MobileinputName}>
-                <h4 className={styles.MobileName}>Name:</h4>
+                <h4 className={styles.MobileName}>Customer Name:</h4>
                 <input maxLength="20" className={styles.Mobileinput} value={name} onChange={(e) => { setname(e.target.value) }} type="text" />
               </label>
 
@@ -1619,7 +1628,7 @@ border:"none",padding: "4px 8px"}} onClick={DeleteProfile}>Delete</button>
               </label>
 
               <label className={styles.MobileinputName}>
-                <h4 style={{marginTop:"-5px"}}>City: </h4>
+                <h4 style={{marginTop:"-5px"}}>Delivery City: </h4>
                 {/* <div style={{ width:"88%", marginLeft:"10px"}}> */}
 
                 {/* <CreatableSelect  
@@ -1644,7 +1653,7 @@ border:"none",padding: "4px 8px"}} onClick={DeleteProfile}>Delete</button>
 
               </label>
 
-              <label className={styles.MobileinputName}>
+              {/* <label className={styles.MobileinputName}>
   <h4 style={{marginLeft:"13px"}}>Current Employer:</h4>
   <input
     type="text"
@@ -1655,16 +1664,16 @@ border:"none",padding: "4px 8px"}} onClick={DeleteProfile}>Delete</button>
     style={{ width: "86%", marginLeft: "12px",height:"32px" }}
     placeholder="Search your current Employer"
   />
-</label>
+</label> */}
 
-              <label className={styles.MobileinputName} style={{position:"relative"}}>
+              {/* <label className={styles.MobileinputName} style={{position:"relative"}}>
                 <h4 className={styles.MobileName}>Total years of Experience: </h4>
                 <input maxLength="3" className={styles.Mobileinput} value={Experiance} onChange={(e) => { handleExperiance(e) }} type="text" />
                 <span className={styles.experiencesuffix}>{Experiance===""?"":"YRS"}</span>
-              </label>
+              </label> */}
 
 
-<div style={{ maxWidth: "400px", margin: "auto", padding: "10px" }}>
+{/* <div style={{ maxWidth: "400px", margin: "auto", padding: "10px" }}>
   <div style={{ display: "flex", gap: "16px" }}>
     <h2
       style={{
@@ -1758,7 +1767,7 @@ border:"none",padding: "4px 8px"}} onClick={DeleteProfile}>Delete</button>
       </div>
     </div>
   ))}
-</div>
+</div> */}
 
 
               <label className={styles.MobileinputName}>
@@ -1779,16 +1788,21 @@ border:"none",padding: "4px 8px"}} onClick={DeleteProfile}>Delete</button>
               </label>
 
               <label className={styles.MobileinputName}>
-                <h4 className={styles.MobileName}>Aadhaar Number:</h4>
+                <h4 className={styles.MobileName}>Government ID:&nbsp;<span className={styles.hint}>(Optional)</span></h4>
                 <input maxLength="12" className={styles.Mobileinput} value={Aadhar} onChange={(e) => { AadharhandleChange(e) }} type="number" />
               </label>
 
               <label className={styles.MobileinputName}>
-                <h4 className={styles.MobileName}>Pan Card Number:</h4>
+                <h4 className={styles.MobileName}>Pan:&nbsp;<span className={styles.hint}>(Optional)</span></h4>
                 <input maxLength="10" className={styles.Mobileinput} value={panCard} onChange={(e) => { PanCardhandleChange(e) }} type="text" />
               </label>
 
               <label className={styles.MobileinputName}>
+                <h4 className={styles.MobileName}>Vendor GSTIN Number: &nbsp;<span className={styles.hint}>(Optional)</span></h4>
+                <input maxLength="10" className={styles.Mobileinput} value={GSTIN} onChange={(e) => { GSTINhandleChange(e) }} type="text" />
+              </label>
+
+              {/* <label className={styles.MobileinputName}>
                 <h4 className={styles.MobileName}>Notice Period in days: </h4>
                 <input maxLength="6" className={styles.Mobileinput} value={NoticePeriod} onChange={(e) => { handleNoticePeriod(e) }} type="number" />
               </label>
@@ -1804,23 +1818,21 @@ border:"none",padding: "4px 8px"}} onClick={DeleteProfile}>Delete</button>
                 <input maxLength="3" className={styles.Mobileinput} value={currentCTC} onChange={(e) => { handleCurrentCTC(e) }} type="text" 
                 />
                 <span className={styles.suffixCTCMob }>{currentCTC===""?"":"LPA"}</span>
-              </label>
+              </label> */}
 
               {/* <label className={styles.MobileinputName}>
                 <h4 className={styles.MobileName}>Qualification:</h4>
                 <input maxLength="10" className={styles.Mobileinput} value={Qualification} onChange={(e) => { handleQualification(e) }} type="text" />
               </label> */}
 
-              <div ref={containerRef} style={{ position: "relative",}} className={styles.MobileinputName}>
+              {/* <div ref={containerRef} style={{ position: "relative",}} className={styles.MobileinputName}>
                  <h4 className={styles.MobileName}>Qualification:</h4>
-                 {/* Clickable Select Box */}
                  <div  onClick={() => setMenuOpen((prev) => !prev)} style={{cursor: "pointer", marginTop:"0px", display:"flex", alignItems:"center"}} className={styles.Mobileinput} >
                      <div style={{paddingLeft:"7px"}}>
                      {Qualification? `${Qualification}` : "Select your qualification"}
                  </div>
                  </div>
 
-                {/* Menu Dropdown */}
                  {menuOpen && (
                     <div
                       style={{
@@ -1883,7 +1895,7 @@ border:"none",padding: "4px 8px"}} onClick={DeleteProfile}>Delete</button>
                 ))}
             </div>
             )}
-          </div>
+          </div> */}
 
               {/* <label className={styles.MobileinputName}>
                 <h4 className={styles.MobileName}>College:</h4>
@@ -1902,9 +1914,9 @@ border:"none",padding: "4px 8px"}} onClick={DeleteProfile}>Delete</button>
                         />
                          </div>
               </label> */}
-                <div className={Style.JobtitleFilterWrapper}>
+                {/* <div className={Style.JobtitleFilterWrapper}> */}
             {/* <buton className={ Active.length===0? Style.active:Style.JobtitleFilter} onClick={() => { getjobs() }}>All</buton> */}
-            {
+            {/* {
               jobTags.map((tags, i) => {
                 return (
                                    
@@ -1913,7 +1925,6 @@ border:"none",padding: "4px 8px"}} onClick={DeleteProfile}>Delete</button>
                     className={tags.value==="TECHNOLOGIES" || tags.value==="EDUCATION" || tags.value==="COLLEGE TYPE" || tags.value==="NOTICE PERIOD" || tags.value==="SALARY" || 
                     tags.value==="EXPERIENCE" || tags.value==="Job Type" || tags.value==="INDUSTRY" || tags.value==="TOOLS/PROTOCOLS" || tags.value==="COMPANY TYPE" || tags.value==="ROLE"?
                     Style.TagHeading: 
-                    //  Active === tags.value ? 
                     Tags.findIndex(  (present)=>{
                       return(
                         present===tags.value
@@ -1925,8 +1936,8 @@ border:"none",padding: "4px 8px"}} onClick={DeleteProfile}>Delete</button>
                 
                   )
               })
-            }
-          </div>
+            } */}
+          {/* </div> */}
 
 
                {/* <label className={styles.inputName}>
@@ -1939,7 +1950,7 @@ border:"none",padding: "4px 8px"}} onClick={DeleteProfile}>Delete</button>
                 />
                          </div>
               </label> */}
-              <label className={styles.inputName}>
+              {/* <label className={styles.inputName}>
   <h4>10th:</h4>
   <input
     type="text"
@@ -1989,7 +2000,7 @@ border:"none",padding: "4px 8px"}} onClick={DeleteProfile}>Delete</button>
     style={{ width: "81%", marginLeft: "18px" }}
     placeholder="Search your masters college"
   />
-</label>
+</label> */}
 
 
 
@@ -2099,7 +2110,7 @@ border:"none",padding: "4px 8px"}} onClick={DeleteProfile}>Delete</button>
       
 
 
-    </>
+    </div>
   )
 }
 export default StudentUpdateProfile
